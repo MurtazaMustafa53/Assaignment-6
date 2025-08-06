@@ -1,5 +1,3 @@
-import 'dart:ffi';
-
 void main() {
   /*
   Implement a code that finds the
